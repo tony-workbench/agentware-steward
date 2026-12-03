@@ -1,0 +1,22 @@
+{
+  "run_id": "20261130T003332Z-ea38f8",
+  "trace": "run-20261130T003332Z-ea38f8.jsonl",
+  "events": 18,
+  "final_hash": "f958e1368452d8bced7b1d6c2c783b88396a21ec3f268b40db860fcc639cb35d",
+  "hash_algorithm": "sha256 over canonical JSON, chained by prev_hash",
+  "counts": {
+    "run_start": 1,
+    "tool_call": 5,
+    "tool_result": 5,
+    "decision": 3,
+    "email_seen": 1,
+    "signals": 1,
+    "llm_call": 1,
+    "run_end": 1
+  },
+  "cost_usd": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "tool_calls": 5,
+  "closed_at": "2026-11-30T00:33:32.593+00:00"
+}

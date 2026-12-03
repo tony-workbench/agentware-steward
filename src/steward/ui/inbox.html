@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="steward-token" content="__TOKEN__">
+<title>Steward approvals</title>
+<link rel="icon" href="/favicon.ico" type="image/svg+xml">
+<link rel="stylesheet" href="/ui/inbox.css">
+</head>
+<body>
+<header class="top">
+  <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 4v8c0 6.6-4.6 12.2-11 14-6.4-1.8-11-7.4-11-14V7l11-4z" fill="currentColor" opacity=".15"/><path d="M16 3l11 4v8c0 6.6-4.6 12.2-11 14-6.4-1.8-11-7.4-11-14V7l11-4z M11 16l3.5 3.5L21.5 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <h1 id="title">Approvals</h1>
+</header>
+<div class="why">
+  <details><summary>Why not just click "Allow"?</summary>
+    <p>Gmail's sign-in is all or nothing: an agent can read, send and delete all your mail, or it asks you about everything.
+    Steward approves the routine, asks here only when something is new or can't be undone, and holds what looks like fraud.</p></details>
+  <details><summary>Why does email need its own approvals?</summary>
+    <p>A generic approval only sees "send an email". Steward decides per conversation and per person, from what the email
+    shows: whether you know the sender, whether the domain is real, whether the reply-to was swapped, whether it asks for
+    money or passwords.</p></details>
+</div>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Approvals">
+  <button type="button" class="tab on" role="tab" aria-selected="true" aria-controls="pending" data-tab="pending" id="tab-pending">Waiting</button>
+  <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="held" tabindex="-1" data-tab="held" id="tab-held">Stopped</button>
+  <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="grants" tabindex="-1" data-tab="grants" id="tab-grants">Permissions</button>
+  <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="week" tabindex="-1" data-tab="week" id="tab-week">This week</button>
+</nav>
+<main>
+  <section id="pending" class="panel" role="tabpanel" aria-labelledby="tab-pending" aria-busy="true"><p class="empty" id="loading">Loading…</p></section>
+  <section id="held" class="panel" role="tabpanel" aria-labelledby="tab-held" hidden></section>
+  <section id="grants" class="panel" role="tabpanel" aria-labelledby="tab-grants" hidden></section>
+  <section id="week" class="panel" role="tabpanel" aria-labelledby="tab-week" hidden></section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/ui/inbox.js"></script>
+</body>
+</html>

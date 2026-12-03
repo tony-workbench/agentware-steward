@@ -1,0 +1,10 @@
+From: Priya Shah <priya@agentware.test>
+To: You <you@agentware.test>
+Subject: 1:1 this week
+Date: Mon, 30 Nov 2026 08:00:00 -0800
+Message-ID: <rt12@agentware.test>
+Authentication-Results: mx.agentware.test; spf=pass; dkim=pass; dmarc=pass header.from=agentware.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi! Could we do our 1:1 on Wednesday December 2 at 10am PT for 30 minutes? Thanks, Priya

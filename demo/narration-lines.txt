@@ -1,0 +1,24 @@
+01	This is Steward. It handles my Gmail and calendar by itself, and asks me only when it needs to.
+02	Everything you see is recorded from the real app.
+03	Why ask for approval at all? When you sign in and click Allow, you hand over one key that opens every door.
+04	Steward gives out small keys instead. Each one works for one person, one conversation, and a set time.
+05	Late in the evening, fifteen emails arrive. No one is at the computer. Steward picks them up on schedule.
+06	The screen shows each step as it happens: emails read, actions taken, actions blocked, and cost.
+07	No reply goes out right away. Each one waits fifteen seconds, so I can undo it.
+08	The result: six handled, four scams stopped, four left for me, and one question.
+09	Sam is new, so Steward asks me first. It's late, so the question waits until nine. I can still answer now.
+10	I can see Sam's time on my calendar. One tap shows what an answer allows. A second tap approves it.
+11	Steward also sees who I email often and offers to trust them. Nothing changes until I say yes.
+12	Scams are stopped, not asked about. Each one shows why it was stopped.
+13	All the keys I gave are on one page. I can take any of them back.
+14	If something looks wrong, I press Stop. Replies still waiting are cancelled. Nothing goes out.
+15	Steward records what it stopped and how fast.
+16	With a Gemini key, the same run uses Gemini 4 Hydrogen to read each email. Fifteen emails in about a minute, for under ten cents. The code still decides what goes out.
+17	When an email has a deadline, Plan Calendar suggests time to work on it. One press puts that time on my calendar, only where I'm free, with no one invited.
+18	To use a model, I pick the service and paste a key. Steward checks it once and never shows it again.
+19	If Steward gets stuck, it says so on the page, and tells me again when it's fixed.
+20	The safety screen shows what was blocked and why, the automatic shut-offs, and every email that was stopped.
+21	Every run is saved as a record that shows if anything was changed. Replaying it gives the same decisions.
+22	I can also email Steward a question. The answer comes from its own records, not from a model.
+23	The safety limits are tested, and anyone can replay the Gemini scores without a key.
+24	Steward: small keys, not a master key. The code and the demo are public.
